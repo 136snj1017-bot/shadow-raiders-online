@@ -1,5 +1,5 @@
 const http=require('http'),fs=require('fs'),path=require('path'),crypto=require('crypto');
-const ROOT=path.join(__dirname,'public'),rooms=new Map();
+const ROOT=path.join(__dirname,'public - 복사본'),rooms=new Map();
 const areas=[null,{id:1,name:'Old Town',action:'추리 카드'},{id:2,name:'Detective Office',action:'추리 카드'},{id:3,name:'Grand Cathedral',action:'백색 카드'},{id:4,name:'Blackmist District',action:'카드 선택'},{id:5,name:'Town Hall',action:'회복 또는 피해'},{id:6,name:"Oliver's Hideout",action:'장비 획득'},{id:7,name:'Underground Passage',action:'흑색 카드'},{id:8,name:'Clockwork Square',action:'추리 카드'},{id:9,name:'Royal Docks',action:'백색 카드'},{id:10,name:"Queen Majesty's Airship",action:'특수 구역'}];
 const rolePool={shadow:[['Nightborn',11],['Veilkeeper',10],['Ashcaller',12],['Dusk Warden',11],['Hollow Duke',13]],raider:[['Royal Agent',11],['Iron Sentinel',12],['Sky Marshal',10],['Dawnblade',13],['Clockwork Guard',11]],citizen:[['Archivist',9],['Mechanic',10],['Courier',8],['Physician',10],['Heiress',9]]};
 const factionCounts={4:[2,2,0],5:[2,2,1],6:[2,2,2],7:[2,2,3],8:[3,3,2],9:[3,3,3],10:[3,3,4]};
