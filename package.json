@@ -1,0 +1,9 @@
+{
+  "name": "shadow-raiders-online",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Browser-based online hidden-faction board game prototype inspired by Shadow Raiders",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" }
+}
